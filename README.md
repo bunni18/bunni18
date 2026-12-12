@@ -1,4 +1,4 @@
-## Hi, I'm Brenda Bailey 👋
+## Hi, I'm Brenda Bailey
 
 **Digital Forensics & Incident Response** · B.S. Cyber Forensics, University of Baltimore (Dean's List, High Honors) · M.S. Cyber Forensics candidate
 
